@@ -1,5 +1,15 @@
 # 图片路径
 /articles/images/* /images/:splat 200
 
-# 
+# 文本文件路径维护
 /assets/files/:name-:hash.txt/  /assets/files/:name-:hash.txt
+
+# 旧文章路径维护
+
+# /articles/research-logs/废弃方案-使用lucky端口转发固定STUN穿透端口 包括末尾带斜杠
+# 重定向到 /articles/notes/废弃方案-使用lucky端口转发固定STUN穿透端口/
+
+/articles/research-logs/%E5%BA%9F%E5%BC%83%E6%96%B9%E6%A1%88-%E4%BD%BF%E7%94%A8lucky%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91%E5%9B%BA%E5%AE%9ASTUN%E7%A9%BF%E9%80%8F%E7%AB%AF%E5%8F%A3 /articles/notes/%E5%BA%9F%E5%BC%83%E6%96%B9%E6%A1%88-%E4%BD%BF%E7%94%A8lucky%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91%E5%9B%BA%E5%AE%9ASTUN%E7%A9%BF%E9%80%8F%E7%AB%AF%E5%8F%A3/ 301
+
+/articles/research-logs/%E5%BA%9F%E5%BC%83%E6%96%B9%E6%A1%88-%E4%BD%BF%E7%94%A8lucky%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91%E5%9B%BA%E5%AE%9ASTUN%E7%A9%BF%E9%80%8F%E7%AB%AF%E5%8F%A3/ /articles/notes/%E5%BA%9F%E5%BC%83%E6%96%B9%E6%A1%88-%E4%BD%BF%E7%94%A8lucky%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91%E5%9B%BA%E5%AE%9ASTUN%E7%A9%BF%E9%80%8F%E7%AB%AF%E5%8F%A3/ 301
+
