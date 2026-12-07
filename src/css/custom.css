@@ -65,7 +65,7 @@
   transition: background-color 0.3s ease;
   
   /* 4. 解决特定浏览器下 16x16 的偏移问题 */
-  vertical-align: middle;
+  /*vertical-align: middle;
 }
 
 /* 针对暗色模式 */
