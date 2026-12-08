@@ -26,6 +26,9 @@ async function injectImageSize() {
       let src = m[2] || m[4];
       const otherAttrs = (m[3] || "") + (m[5] || "");
 
+      // ★ 跳过标记：带 data-no-inject 的 img 原样保留，不注入任何内容
+      if (/\bdata-no-inject\b/.test(fullMatch)) continue;
+
       if (!src || src.startsWith('http') || src.startsWith('data:')) continue;
 
       // 路径解析
